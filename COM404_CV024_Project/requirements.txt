@@ -1,0 +1,15 @@
+# Core Deep Learning & Dataset Pipeline
+tensorflow>=2.15.0
+tensorflow-datasets>=4.9.0
+importlib_resources>=5.12.0
+
+# Numerical Computing & Data Handling
+numpy>=1.24.0
+pandas>=2.0.0
+h5py>=3.9.0
+
+# Evaluation Metrics & Visualization
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+Pillow>=10.0.0
